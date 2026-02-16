@@ -1,0 +1,22 @@
+{
+  "tableName": "transaction",
+  "tableType": "OFFLINE",
+  "segmentsConfig": {
+    "timeColumnName": "transactionTime",
+    "schemaName": "transaction",
+    "replication": "1"
+  },
+  "tenants": {},
+  "tableIndexConfig": {
+    "loadMode": "MMAP"
+  },
+  "ingestionConfig": {
+    "batchIngestionConfig": {
+      "segmentIngestionType": "APPEND",
+      "segmentIngestionFrequency": "DAILY"
+    }
+  },
+  "metadata": {
+    "customConfigs": {}
+  }
+}

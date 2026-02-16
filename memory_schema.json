@@ -1,0 +1,25 @@
+{
+  "schemaName": "memory",
+  "dimensionFieldSpecs": [
+    {
+      "name": "session_id",
+      "dataType": "STRING"
+    },
+    {
+      "name": "role",
+      "dataType": "STRING"
+    },
+    {
+      "name": "content",
+      "dataType": "STRING"
+    }
+  ],
+  "dateTimeFieldSpecs": [
+    {
+      "name": "ts",
+      "dataType": "LONG",
+      "format": "1:MILLISECONDS:EPOCH",
+      "granularity": "1:MILLISECONDS"
+    }
+  ]
+}

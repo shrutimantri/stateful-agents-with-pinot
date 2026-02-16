@@ -1,0 +1,146 @@
+[
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770711747654
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770711755439
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "Whats the average order price of these transactions?",
+    "ts": 1770711756517
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The average order price of these transactions is 67.854.\n",
+    "ts": 1770711759785
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770711801485
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770711808775
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "Whats the average order price of these transactions?",
+    "ts": 1770711809938
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The average order price of these transactions is 67.854.\n",
+    "ts": 1770711812940
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770711977914
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770711986547
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "can you just tell me the details of the last order?",
+    "ts": 1770711987657
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The last order has transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, and was made in the United Kingdom.\n",
+    "ts": 1770711991402
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770712051694
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770712060631
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "can you just tell me the details of the second last order?",
+    "ts": 1770712061724
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The second last order has transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, and was made in the United Kingdom.\n",
+    "ts": 1770712065476
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770789943397
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770789951695
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "can you just tell me the details of the second last order?",
+    "ts": 1770789952823
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The second last order has transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, and was made in the United Kingdom.",
+    "ts": 1770789956310
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "List the last 10 transactions for the userId 324429",
+    "ts": 1770790310248
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "Here are the last 10 transactions for userId 324429, ordered by transaction time: transactionId 6336605, transactionTime 1548394320000, itemCode \"462798\", itemDescription \"BOTANICAL LAVENDER GIFT WRAP \", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440475\", itemDescription \"12 PENCILS SMALL TUBE RED RETROSPOT\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"474159\", itemDescription \"WOODEN TREE CHRISTMAS SCANDINAVIAN\", numberOfItemsPurchased 72, costPerItem 0.41, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440433\", itemDescription \"12 PENCIL SMALL TUBE WOODLAND\", numberOfItemsPurchased 72, costPerItem 0.9, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"440076\", itemDescription \"PORCELAIN T-LIGHT HOLDERS ASSORTED\", numberOfItemsPurchased 36, costPerItem 1.73, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"464898\", itemDescription \"BAKING SET 9 PIECE RETROSPOT \", numberOfItemsPurchased 9, costPerItem 6.84, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"462840\", itemDescription \"BOTANICAL ROSE GIFT WRAP\", numberOfItemsPurchased 75, costPerItem 0.58, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"1771938\", itemDescription \"SET OF 3 HEART COOKIE CUTTERS\", numberOfItemsPurchased 36, costPerItem 2.01, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"477939\", itemDescription \"SET OF 3 NOTEBOOKS IN PARCEL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\"; transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, country \"United Kingdom\".\n",
+    "ts": 1770790316697
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "user",
+    "content": "can you just tell me the details of the second last order?",
+    "ts": 1770790316789
+  },
+  {
+    "session_id": "demo_session_1",
+    "role": "model",
+    "content": "The second last order has transactionId 6336605, transactionTime 1548394320000, itemCode \"471849\", itemDescription \"HEART OF WICKER SMALL\", numberOfItemsPurchased 36, costPerItem 2.28, and was made in the United Kingdom.\n",
+    "ts": 1770790319459
+  }
+]

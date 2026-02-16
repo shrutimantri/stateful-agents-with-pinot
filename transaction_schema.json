@@ -1,0 +1,43 @@
+{
+  "schemaName": "transaction",
+  "dimensionFieldSpecs": [
+    {
+      "name": "userId",
+      "dataType": "INT"
+    },
+    {
+      "name": "transactionId",
+      "dataType": "LONG"
+    },
+    {
+      "name": "itemCode",
+      "dataType": "STRING"
+    },
+    {
+      "name": "itemDescription",
+      "dataType": "STRING"
+    },
+    {
+      "name": "country",
+      "dataType": "STRING"
+    }
+  ],
+  "metricFieldSpecs": [
+    {
+      "name": "numberOfItemsPurchased",
+      "dataType": "INT"
+    },
+    {
+      "name": "costPerItem",
+      "dataType": "DOUBLE"
+    }
+  ],
+  "dateTimeFieldSpecs": [
+    {
+      "name": "transactionTime",
+      "dataType": "LONG",
+      "format": "1:MILLISECONDS:EPOCH",
+      "granularity": "1:MILLISECONDS"
+    }
+  ]
+}
